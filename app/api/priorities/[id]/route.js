@@ -1,4 +1,3 @@
-// app\api\priorities\[id]\route.js
 import { NextResponse } from "next/server";
 import connectDB from "@/lib/mongodb";
 import Priority from "@/models/Priority";

@@ -1,4 +1,3 @@
-// app/settings/page.js
 "use client";
 import { useEffect, useState, useCallback } from "react";
 import { DOMAIN_COLORS } from "@/lib/domainColors";

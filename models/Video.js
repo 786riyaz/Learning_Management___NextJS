@@ -1,4 +1,3 @@
-// models/Video.js
 import mongoose from "mongoose";
 
 const VideoSchema = new mongoose.Schema(
