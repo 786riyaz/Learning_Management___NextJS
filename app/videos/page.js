@@ -40,7 +40,7 @@ if (sortConfig.field !== field) return <span className="ml-1 text-gray-400">↕<
 return <span className="ml-1">{sortConfig.dir === "asc" ? "↑" : "↓"}</span>;
 }
 function getPaginationRange(current, total) {
-const maxVisible = 10;
+const maxVisible = 7;
 if (total <= maxVisible) return Array.from({ length: total }, (_, i) => i + 1);
 let start = Math.max(1, current - Math.floor(maxVisible / 2));
 let end = start + maxVisible - 1;
@@ -125,7 +125,7 @@ const [loading, setLoading] = useState(true);
 const [submitting, setSubmitting] = useState(false);
 const [toast, setToast] = useState(null);
 const [search, setSearch] = useState("");
-const [selectedDomain, setSelectedDomain] = useState(null); // null = waiting for settings
+const [selectedDomain, setSelectedDomain] = useState(null);
 const [selectedTopic, setSelectedTopic] = useState("");
 const [seriesFilter, setSeriesFilter] = useState(false);
 const [notSeriesFilter, setNotSeriesFilter] = useState(false);
@@ -172,13 +172,11 @@ const fromVideos = videos.map((v) => v.domain);
 return sortDomains([...new Set([...fromPriorities, ...fromVideos].filter(Boolean))], domainOrder);
 }, [priorities, videos, domainOrder]);
 const domainColorMap = useMemo(() => buildColorMap(uniqueDomains, colorOverrides), [uniqueDomains, colorOverrides]);
-// Once settings load, apply default domain
 useEffect(() => {
 if (appSettings !== null && selectedDomain === null) {
 setSelectedDomain(settingsDefaultDomain ?? "");
 }
 }, [appSettings]); // eslint-disable-line
-// Validate default domain against actual data once both loaded
 useEffect(() => {
 if (selectedDomain && (priorities.length > 0 || videos.length > 0)) {
 const allDomains = [...new Set([...priorities.map(p=>p.domain), ...videos.map(v=>v.domain)].filter(Boolean))];
@@ -209,7 +207,6 @@ const uniqueChannels = useMemo(() => [...new Set(videos.map((v) => v.channelName
 function normalizeYtUrl(url) {
 try {
 const u = new URL(url);
-// Handle shorts: /shorts/<id>
 if (u.pathname.startsWith("/shorts/")) {
 return u.pathname.split("/shorts/")[1].split("/")[0];
 }
@@ -229,7 +226,6 @@ if (v.videoName.trim().toLowerCase() === normName && vChannel === normChannel &&
 return false;
 });
 }
-// FIX 1: Added youtube.com/shorts support
 function isValidYoutubeUrl(url) {
 return url && (
 url.includes("youtube.com/watch") ||
@@ -286,10 +282,8 @@ const payload = { ...formData, domain: formData.domain || "", priority: Number(f
 try {
 const topicExists = priorities.some((p) => p.domain.trim().toLowerCase() === (formData.domain || "").trim().toLowerCase() && p.topic.trim().toLowerCase() === formData.topic.trim().toLowerCase());
 if (!topicExists && formData.domain && formData.topic) {
-// FIX 2: Use actual values from the form fields instead of hardcoded 0
 const newLearnPriority = Number(formData.priority) || 0;
 const newModuleOrder = Number(formData.priority) || 0;
-// FIX 3: Check if learnPriority is already taken before creating new topic
 if (newLearnPriority !== 0) {
 const priorityTaken = priorities.some((p) => Number(p.learnPriority) === newLearnPriority);
 if (priorityTaken) {
@@ -446,7 +440,6 @@ const wb = XLSX.utils.book_new();
 XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(data), "Videos");
 saveAs(new Blob([XLSX.write(wb, { bookType: "xlsx", type: "array" })], { type: "application/octet-stream" }), "videos.xlsx");
 }
-// FIX 1: getYtId also extracts ID from shorts URLs
 function getYtId(url) {
 try {
 const u = new URL(url);
@@ -465,26 +458,26 @@ return (
 {toast.msg}
 </div>
 )}
-<div className="p-6 max-w-screen-xl mx-auto">
+<div className="p-3 sm:p-6 max-w-screen-xl mx-auto">
 {/* Header */}
-<div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+<div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 sm:mb-6">
 <div>
-<h1 className="text-3xl font-bold text-gray-900 dark:text-white">🎬 YouTube Videos</h1>
+<h1 className="text-2xl sm:text-3xl font-bold text-gray-900 dark:text-white">🎬 YouTube Videos</h1>
 <p className="text-sm text-gray-500 mt-1">{totalVideos} total · {downloadedCount} downloaded · {pendingCount} pending</p>
 </div>
 <div className="flex flex-wrap gap-2">
-<button onClick={() => { setFormOpen((o) => !o); if (formOpen) resetForm(); }} className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors">
-{formOpen ? "✕ Close Form" : "+ Add Video"}
+<button onClick={() => { setFormOpen((o) => !o); if (formOpen) resetForm(); }} className="bg-blue-600 hover:bg-blue-700 text-white px-3 py-2 rounded-lg text-sm font-medium transition-colors">
+{formOpen ? "✕ Close" : "+ Add Video"}
 </button>
-<button onClick={() => setImportModal(true)} className="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors">↑ Import Excel</button>
+<button onClick={() => setImportModal(true)} className="bg-purple-600 hover:bg-purple-700 text-white px-3 py-2 rounded-lg text-sm font-medium transition-colors">↑ Import</button>
 <input ref={importFileRef} type="file" accept=".xlsx,.xls" hidden onChange={handleExcelImport} />
-<button onClick={exportToExcel} className="bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-lg text-sm font-medium transition-colors">↓ Export ({filteredSorted.length})</button>
+<button onClick={exportToExcel} className="bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-2 rounded-lg text-sm font-medium transition-colors">↓ Export ({filteredSorted.length})</button>
 </div>
 </div>
 {/* Import Modal */}
 {importModal && (
-<div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60" onClick={() => setImportModal(false)}>
-<div className="bg-white dark:bg-gray-900 rounded-xl shadow-2xl p-6 w-full max-w-md mx-4" onClick={(e) => e.stopPropagation()}>
+<div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4" onClick={() => setImportModal(false)}>
+<div className="bg-white dark:bg-gray-900 rounded-xl shadow-2xl p-6 w-full max-w-md" onClick={(e) => e.stopPropagation()}>
 <h2 className="text-lg font-semibold text-gray-900 dark:text-white mb-1">↑ Import Excel</h2>
 <p className="text-xs text-gray-500 dark:text-gray-400 mb-4">If your Excel rows have blank <strong>Domain</strong> or <strong>Topic</strong> columns, set defaults below.</p>
 <div className="flex flex-col gap-3">
@@ -509,7 +502,7 @@ placeholder="Select or type topic…" className="border dark:border-gray-700 bg-
 )}
 {/* Form */}
 {formOpen && (
-<div className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl p-6 mb-6 shadow-sm">
+<div className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl p-4 sm:p-6 mb-4 sm:mb-6 shadow-sm">
 <h2 className="text-lg font-semibold mb-4 text-gray-800 dark:text-white">{editingId ? "✏️ Edit Video" : "➕ Add New Video"}</h2>
 <form onSubmit={handleSubmit} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
 <div className="flex flex-col gap-1">
@@ -535,16 +528,12 @@ Priority
 </label>
 <input type="number" name="priority" placeholder="Auto-filled from topic" value={formData.priority} onChange={handleChange}
 className={`border dark:border-gray-700 p-2.5 rounded-lg text-sm w-full ${formData.priority !== "" ? "bg-green-50 dark:bg-green-900/20 border-green-300 dark:border-green-700" : "bg-white dark:bg-gray-800"} text-gray-900 dark:text-white`} />
-{formData.topic && formData.priority !== "" && topicPriorityMap[`${formData.domain}::${formData.topic}`] !== undefined && <p className="text-xs text-green-600 dark:text-green-400 mt-0.5">✓ Synced from priorities</p>}
-{formData.topic && !priorities.some((p) => p.domain.trim().toLowerCase() === (formData.domain||"").trim().toLowerCase() && p.topic.trim().toLowerCase() === formData.topic.trim().toLowerCase()) && (
-<p className="text-xs text-blue-500 dark:text-blue-400 mt-0.5">✦ New topic — enter priority manually</p>
-)}
 </div>
 <div className="flex flex-col gap-1 sm:col-span-2 lg:col-span-3">
 <label className="text-xs font-semibold text-gray-500 uppercase tracking-wide">
 YouTube Link *{ytFetching && <span className="ml-2 text-blue-500 normal-case font-normal animate-pulse">⟳ Fetching info…</span>}
 </label>
-<input type="url" name="youtubeLink" placeholder="Paste YouTube link — video name & channel will auto-fill" value={formData.youtubeLink} onChange={handleChange} required className="border dark:border-gray-700 bg-white dark:bg-gray-800 p-2.5 rounded-lg text-sm text-gray-900 dark:text-white" />
+<input type="url" name="youtubeLink" placeholder="Paste YouTube link — video name & channel will auto-fill" value={formData.youtubeLink} onChange={handleChange} required className="border dark:border-gray-700 bg-white dark:bg-gray-800 p-2.5 rounded-lg text-sm text-gray-900 dark:text-white w-full" />
 {!ytFetching && isValidYoutubeUrl(formData.youtubeLink) && <p className="text-xs text-green-600 dark:text-green-400 mt-0.5">✓ Valid YouTube URL detected</p>}
 </div>
 <div className="flex flex-col gap-1">
@@ -557,7 +546,7 @@ className={`border dark:border-gray-700 p-2.5 rounded-lg text-sm w-full ${formDa
 <ComboBox name="channelName" value={formData.channelName} onChange={handleChange} options={uniqueChannels} placeholder="Auto-filled from YouTube link"
 className={`${inputCls} ${formData.channelName && isValidYoutubeUrl(formData.youtubeLink) ? "!bg-green-50 dark:!bg-green-900/20 !border-green-300 dark:!border-green-700" : ""}`} />
 </div>
-<div className="flex items-center gap-6 pt-4">
+<div className="flex items-center gap-6 pt-2 sm:pt-4">
 <label className="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="series" name="series" checked={!!formData.series} onChange={handleChange} className="w-4 h-4 accent-blue-600" /><span className="text-sm text-gray-700 dark:text-gray-300">Is Series</span></label>
 <label className="flex items-center gap-2 cursor-pointer"><input type="checkbox" id="downloaded" name="downloaded" checked={!!formData.downloaded} onChange={handleChange} className="w-4 h-4 accent-blue-600" /><span className="text-sm text-gray-700 dark:text-gray-300">Downloaded</span></label>
 </div>
@@ -569,14 +558,13 @@ className={`${inputCls} ${formData.channelName && isValidYoutubeUrl(formData.you
 </div>
 )}
 {/* Filters */}
-<div className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl p-4 mb-4 shadow-sm">
+<div className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl p-3 sm:p-4 mb-4 shadow-sm">
 <div className="flex flex-col gap-3">
 <div className="relative">
 <span className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-400 text-sm">🔍</span>
 <input type="text" placeholder="Search domain, topic, video…" value={search} onChange={(e) => setSearch(e.target.value)}
 className="w-full pl-9 pr-3 py-2 border dark:border-gray-700 bg-white dark:bg-gray-800 rounded-lg text-sm text-gray-900 dark:text-white placeholder-gray-400 outline-none" />
 </div>
-{/* Domain Buttons with colors */}
 <div className="flex flex-wrap items-center gap-2">
 <button onClick={() => handleDomainFilterChange("")}
 className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors ${!selectedDomain ? "bg-gray-700 text-white border-gray-700" : "bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700"}`}>
@@ -593,10 +581,11 @@ className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors 
 );
 })}
 </div>
-<div className="flex flex-wrap items-center gap-4">
-<div className="min-w-48">
+<div className="flex flex-wrap items-center gap-3">
+<div className="w-full sm:w-48">
 <TopicFilterDropdown grouped={filterTopicGrouped} value={selectedTopic} onChange={setSelectedTopic} allDomains={uniqueDomains} domainColorMap={domainColorMap} />
 </div>
+<div className="flex flex-wrap gap-3">
 <label className="flex items-center gap-2 cursor-pointer text-sm text-gray-700 dark:text-gray-300 select-none">
 <input type="checkbox" checked={seriesFilter} onChange={(e) => { setSeriesFilter(e.target.checked); if (e.target.checked) setNotSeriesFilter(false); }} className="w-4 h-4 accent-indigo-600" />Series
 </label>
@@ -609,6 +598,7 @@ className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors 
 <label className="flex items-center gap-2 cursor-pointer text-sm text-gray-700 dark:text-gray-300 select-none">
 <input type="checkbox" checked={notDownloadedFilter} onChange={(e) => { setNotDownloadedFilter(e.target.checked); if (e.target.checked) setDownloadedFilter(false); }} className="w-4 h-4 accent-red-500" />Not Downloaded
 </label>
+</div>
 </div>
 </div>
 {hasActiveFilter && (
@@ -625,8 +615,8 @@ className={`px-3 py-1.5 rounded-lg text-xs font-medium border transition-colors 
 )}
 <p className="text-xs text-gray-400 mt-2">Showing {filteredSorted.length} of {totalVideos} videos</p>
 </div>
-{/* Table */}
-<div className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl shadow-sm overflow-hidden">
+{/* Table — desktop only */}
+<div className="hidden md:block bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl shadow-sm overflow-hidden">
 {loading ? (
 <div className="flex items-center justify-center py-20 text-gray-400"><span className="animate-spin mr-2">⟳</span> Loading videos…</div>
 ) : paginatedVideos.length === 0 ? (
@@ -701,6 +691,65 @@ className={`text-xs px-2 py-1 rounded font-medium transition-colors ${isDownload
 })}
 </tbody>
 </table>
+</div>
+)}
+</div>
+{/* Cards — mobile only */}
+<div className="md:hidden">
+{loading ? (
+<div className="flex items-center justify-center py-20 text-gray-400"><span className="animate-spin mr-2">⟳</span> Loading videos…</div>
+) : paginatedVideos.length === 0 ? (
+<div className="py-20 text-center text-gray-400"><div className="text-4xl mb-3">🎬</div><p className="text-sm">No videos found.</p></div>
+) : (
+<div className="flex flex-col gap-3">
+{paginatedVideos.map((item) => {
+const ytId = getYtId(item.youtubeLink);
+const thumbnail = ytId ? `https://img.youtube.com/vi/${ytId}/mqdefault.jpg` : null;
+const domain = item.domain || "";
+const domainColor = domain ? (domainColorMap[item.domain] || DOMAIN_COLORS[0]) : null;
+const key = `${item.domain}::${item.topic}`;
+const livePriority = topicPriorityMap[key] ?? item.priority;
+const isSeries = parseBool(item.series);
+const isDownloaded = parseBool(item.downloaded);
+return (
+<div key={item._id} className="bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-xl shadow-sm overflow-hidden">
+<div className="flex gap-3 p-3">
+{thumbnail ? (
+<img src={thumbnail} alt={item.videoName} className="w-24 h-16 object-cover rounded-lg flex-shrink-0 bg-gray-200" onError={(e) => { e.target.style.display = "none"; }} />
+) : (
+<div className="w-24 h-16 bg-gray-200 dark:bg-gray-700 rounded-lg flex-shrink-0 flex items-center justify-center text-gray-400 text-xs">No img</div>
+)}
+<div className="flex-1 min-w-0">
+<a href={item.youtubeLink} target="_blank" rel="noopener noreferrer"
+className="text-gray-900 dark:text-white font-semibold text-sm leading-snug line-clamp-2 hover:text-blue-600 dark:hover:text-blue-400 block mb-1">
+{item.videoName}
+</a>
+{item.channelName && <p className="text-xs text-gray-500 dark:text-gray-400 truncate">{item.channelName}</p>}
+</div>
+</div>
+<div className="px-3 pb-2 flex flex-wrap gap-1.5">
+<span className="inline-block bg-blue-100 dark:bg-blue-900/40 text-blue-800 dark:text-blue-300 text-xs font-bold px-2 py-0.5 rounded">P: {livePriority}</span>
+{domainColor && (
+<span className={`inline-flex items-center gap-1 text-xs font-medium px-2 py-0.5 rounded ${domainColor.bg} ${domainColor.text}`}>
+<span className={`w-1.5 h-1.5 rounded-full ${domainColor.dot}`} />{domain}
+</span>
+)}
+<span className="inline-block bg-purple-100 dark:bg-purple-900/40 text-purple-800 dark:text-purple-300 text-xs px-2 py-0.5 rounded">{item.topic}</span>
+{isSeries && <span className="inline-block bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 text-xs px-2 py-0.5 rounded">Series</span>}
+</div>
+<div className="px-3 pb-3 flex items-center justify-between gap-2 border-t dark:border-gray-800 pt-2">
+<button onClick={() => toggleDownloaded(item)}
+className={`text-xs px-2.5 py-1 rounded font-medium transition-colors ${isDownloaded ? "bg-green-100 dark:bg-green-900/40 text-green-700 dark:text-green-400" : "bg-gray-100 dark:bg-gray-700 text-gray-500"}`}>
+{isDownloaded ? "✅ Downloaded" : "⬜ Not Downloaded"}
+</button>
+<div className="flex gap-2">
+<button onClick={() => handleEdit(item)} className="bg-blue-600 hover:bg-blue-700 text-white text-xs px-3 py-1.5 rounded transition-colors">Edit</button>
+<button onClick={() => handleDelete(item._id)} className="bg-red-500 hover:bg-red-600 text-white text-xs px-3 py-1.5 rounded transition-colors">Del</button>
+</div>
+</div>
+</div>
+);
+})}
 </div>
 )}
 </div>
