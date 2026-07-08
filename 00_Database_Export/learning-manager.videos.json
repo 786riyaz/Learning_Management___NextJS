@@ -28,13 +28,13 @@
   "videoName": "Episode 1: How To Master Communication Skills | Communication Mastery Series by Aakash Gupta",
   "channelName": "Aakash Guptaa",
   "youtubeLink": "https://www.youtube.com/watch?v=hJegA740NEo&list=PLv9O1ieIsEgfbNVwPqWxlZq_JtKmnsubv",
-  "series": "true",
+  "series": true,
   "downloaded": false,
   "createdAt": {
     "$date": "2026-05-12T09:31:29.965Z"
   },
   "updatedAt": {
-    "$date": "2026-05-13T09:01:06.721Z"
+    "$date": "2026-06-02T05:59:31.420Z"
   },
   "__v": 0
 },
@@ -9665,7 +9665,7 @@
   "domain": "WebDev",
   "priority": 222,
   "topic": "Redis",
-  "videoName": "05 User profile in Redis   JSON vs HASH",
+  "videoName": "05 User profile in Redis JSON vs HASH",
   "channelName": "Chai aur Code",
   "youtubeLink": "https://www.youtube.com/watch?v=MFnK1PRABDU",
   "series": false,
@@ -9674,7 +9674,7 @@
     "$date": "2026-05-16T10:41:09.244Z"
   },
   "updatedAt": {
-    "$date": "2026-05-16T10:41:09.244Z"
+    "$date": "2026-06-13T10:51:13.916Z"
   },
   "__v": 0
 },
@@ -9825,7 +9825,7 @@
   "domain": "WebDev",
   "priority": 217,
   "topic": "MERN",
-  "videoName": "File sharing app with deployment  in Node Js, Express Js, Mongo DB in Hindi",
+  "videoName": "File sharing app with deployment in Node Js, Express Js, Mongo DB in Hindi",
   "channelName": "Coder's Gyan",
   "youtubeLink": "https://www.youtube.com/watch?v=_xKCi5OI_Mg",
   "series": false,
@@ -9834,7 +9834,7 @@
     "$date": "2026-05-16T10:46:03.266Z"
   },
   "updatedAt": {
-    "$date": "2026-05-16T10:46:03.266Z"
+    "$date": "2026-06-13T10:51:07.108Z"
   },
   "__v": 0
 },
@@ -10245,7 +10245,7 @@
   "domain": "WebDev",
   "priority": 206,
   "topic": "Git",
-  "videoName": "Monorepo setup guide   How Big Companies Share Code Across Projects",
+  "videoName": "Monorepo setup guide How Big Companies Share Code Across Projects",
   "channelName": "Chai aur Code",
   "youtubeLink": "https://www.youtube.com/watch?v=780Fyv-SAUk",
   "series": false,
@@ -10254,7 +10254,7 @@
     "$date": "2026-05-18T10:15:42.763Z"
   },
   "updatedAt": {
-    "$date": "2026-05-18T10:15:42.763Z"
+    "$date": "2026-06-13T10:50:56.575Z"
   },
   "__v": 0
 },
@@ -10485,7 +10485,7 @@
   "domain": "Other Programming",
   "priority": 601,
   "topic": "IoT",
-  "videoName": "How to Make a Radar with Arduino |  Arduino Project | Indian LifeHacker",
+  "videoName": "How to Make a Radar with Arduino | Arduino Project | Indian LifeHacker",
   "channelName": "Indian LifeHacker",
   "youtubeLink": "https://www.youtube.com/watch?v=JvmIutmQd9U&list=PLKASro0L7R2XA4I8bJpARx9vq9hSyos7l",
   "series": true,
@@ -10494,7 +10494,7 @@
     "$date": "2026-05-18T12:26:52.465Z"
   },
   "updatedAt": {
-    "$date": "2026-05-18T12:27:14.066Z"
+    "$date": "2026-06-13T10:51:24.787Z"
   },
   "__v": 0
 },
@@ -11623,7 +11623,7 @@
     "$oid": "6a153b8f7d9cb208dc978e94"
   },
   "domain": "Other Programming",
-  "priority": 0,
+  "priority": 612,
   "topic": "Go Lang",
   "videoName": "Build a FullStack AI App with Next.js 16, Golang, PostgreSQL and N8N | Fullstack Golang Project",
   "channelName": "Sangam Mukherjee",
@@ -11634,7 +11634,7 @@
     "$date": "2026-05-26T06:19:59.848Z"
   },
   "updatedAt": {
-    "$date": "2026-05-26T06:19:59.848Z"
+    "$date": "2026-06-01T07:13:43.323Z"
   },
   "__v": 0
 },
@@ -11715,6 +11715,3446 @@
   },
   "updatedAt": {
     "$date": "2026-05-26T13:25:58.097Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a15a9b8d526eadf398e2b1b"
+  },
+  "domain": "WebDev",
+  "priority": 225,
+  "topic": "Web Dev",
+  "videoName": "Sigma Web Development Course - Web Development Tutorials in Hindi 🗿",
+  "channelName": "CodeWithHarry",
+  "youtubeLink": "https://www.youtube.com/playlist?list=PLu0W_9lII9agq5TrH9XLIKQvv0iaF2X3w",
+  "series": true,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-05-26T14:10:00.862Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-26T14:10:00.862Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a15a9ced526eadf398e2b1c"
+  },
+  "domain": "Personal",
+  "priority": 707,
+  "topic": "Financial",
+  "videoName": "“Mutual Funds” ka Asal Matlab #Ep1",
+  "channelName": "Labour Law Advisor",
+  "youtubeLink": "https://www.youtube.com/shorts/caxkThfU09c",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-05-26T14:10:22.603Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-26T14:10:22.603Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a15a9e1d526eadf398e2b1d"
+  },
+  "domain": "Personal",
+  "priority": 705,
+  "topic": "Personality",
+  "videoName": "Be DISCIPLINED To Be Great and Successful ! THE POWER OF DISCIPLINE Book Summary in hindi",
+  "channelName": "SeeKen",
+  "youtubeLink": "https://www.youtube.com/watch?v=Jvl2-_aQLdQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-05-26T14:10:41.231Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-26T14:10:41.231Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a15b13ed526eadf398e2b1e"
+  },
+  "domain": "AI/LLM",
+  "priority": 402,
+  "topic": "LLM",
+  "videoName": "How to Visualize ANY LLM Architecture in 2 Minutes (Hugging Face Hack)",
+  "channelName": "Neil Dave",
+  "youtubeLink": "https://www.youtube.com/shorts/d7ENxh2WnuE",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-05-26T14:42:06.552Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-26T14:42:06.552Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a15b152d526eadf398e2b1f"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "WebRTC Deep Dive: The Protocol That Powers Every Video Call",
+  "channelName": "ByteMonk",
+  "youtubeLink": "https://www.youtube.com/watch?v=Kn_3uHaKz7Q",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-05-26T14:42:26.154Z"
+  },
+  "updatedAt": {
+    "$date": "2026-05-26T14:42:26.154Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d3044c0bbf11d304ff4ef"
+  },
+  "domain": "AI/LLM",
+  "priority": 416,
+  "topic": "OpenClaw",
+  "videoName": "OpenClaw Full Tutorial for Beginners – How to Set Up and Use OpenClaw (ClawdBot / MoltBot)",
+  "channelName": "freeCodeCamp.org",
+  "youtubeLink": "https://www.youtube.com/watch?v=n1sfrc-RjyM",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T07:09:56.164Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:09:56.164Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d3052c0bbf11d304ff4f0"
+  },
+  "domain": "AI/LLM",
+  "priority": 406,
+  "topic": "AI Agent",
+  "videoName": "LLM vs AI Agents - Whats the Difference? - Claude Agent SDK Series",
+  "channelName": "Piyush Garg",
+  "youtubeLink": "https://www.youtube.com/watch?v=FOOF_Zzasjc",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T07:10:10.257Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:10:10.257Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d305ec0bbf11d304ff4f1"
+  },
+  "domain": "General",
+  "priority": 102,
+  "topic": "English",
+  "videoName": "Stop Saying VERY SHY | Use TIMID Instead #shorts",
+  "channelName": "Learn with Simran",
+  "youtubeLink": "https://www.youtube.com/shorts/8ORHUui-eHM",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T07:10:22.972Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:10:22.972Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d3068c0bbf11d304ff4f2"
+  },
+  "domain": "General",
+  "priority": 101,
+  "topic": "Communication Skill",
+  "videoName": "Day 19 why good communication is important?? #communicationskills #motivation",
+  "channelName": "Ranjan",
+  "youtubeLink": "https://www.youtube.com/shorts/v7AhrfuHoZI",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T07:10:32.042Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:10:32.042Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d3080c0bbf11d304ff4f3"
+  },
+  "domain": "AI/LLM",
+  "priority": 416,
+  "topic": "OpenClaw",
+  "videoName": "Build your own openclaw | Complete AI project",
+  "channelName": "Chai aur Code",
+  "youtubeLink": "https://www.youtube.com/watch?v=nGareZEhdpI",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T07:10:56.956Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:10:56.956Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d309ac0bbf11d304ff4f4"
+  },
+  "domain": "General",
+  "priority": 102,
+  "topic": "English",
+  "videoName": "Day 12: Phrasal verbs #vocabs #englishlanguage",
+  "channelName": "Impressive English",
+  "youtubeLink": "https://www.youtube.com/shorts/vqHKuKSCnSY",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T07:11:22.568Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:11:22.568Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d3112c0bbf11d304ff4f6"
+  },
+  "domain": "AI/LLM",
+  "priority": 417,
+  "topic": "Claude",
+  "videoName": "INTERACTIVE CLAUDE FULL COURSE 4 HOURS: Build & Sell (2026)",
+  "channelName": "Samin Yasar",
+  "youtubeLink": "https://www.youtube.com/watch?v=KTEe5705RHw",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T07:13:22.715Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:13:58.852Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d315bc0bbf11d304ff4f7"
+  },
+  "domain": "AI/LLM",
+  "priority": 417,
+  "topic": "Claude",
+  "videoName": "CLAUDE CODE FULL COURSE 12 HOURS: Build Real AI Projects (2026)",
+  "channelName": "Mayank Aggarwal",
+  "youtubeLink": "https://www.youtube.com/watch?v=05aY2LRIC3s",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T07:14:35.533Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:14:35.533Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d316cc0bbf11d304ff4f8"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "JavaScript Tricky Interview Question Explained in Hindi #javascriptinterview",
+  "channelName": "Code Step By Step",
+  "youtubeLink": "https://www.youtube.com/shorts/3V9ID22Yse8",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T07:14:52.259Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:14:52.259Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d3192c0bbf11d304ff4f9"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Largest number formed from an array",
+  "channelName": "Techdose",
+  "youtubeLink": "https://www.youtube.com/watch?v=qEIGhVtZ-sg",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T07:15:30.962Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:15:30.962Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d319bc0bbf11d304ff4fa"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "The 5-Step DP Formula That Solves Any Problem !",
+  "channelName": "CsMadeEz",
+  "youtubeLink": "https://www.youtube.com/watch?v=duSmc87gaUo",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T07:15:39.990Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:15:39.990Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d4451c0bbf11d304ff4fb"
+  },
+  "domain": "System Design",
+  "priority": 501,
+  "topic": "System Design",
+  "videoName": "What is Forward Proxy & Reverse Proxy ? | Must Know for Developers | System Design Foundation",
+  "channelName": "Satyam Scripts",
+  "youtubeLink": "https://www.youtube.com/shorts/RLyWdxrCkYk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T08:35:29.291Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T08:35:29.291Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d4f71c0bbf11d304ff4fc"
+  },
+  "domain": "System Design",
+  "priority": 501,
+  "topic": "System Design",
+  "videoName": "System Design One Shot Full Course",
+  "channelName": "Telusko",
+  "youtubeLink": "https://www.youtube.com/watch?v=Vnm-ycSfJx4",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T09:22:57.084Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T09:22:57.084Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d4f85c0bbf11d304ff4fd"
+  },
+  "domain": "AI/LLM",
+  "priority": 413,
+  "topic": "AI Tools",
+  "videoName": "Finally I can now Build Amazing UI/UX using this AI Tool",
+  "channelName": "Piyush Garg",
+  "youtubeLink": "https://www.youtube.com/watch?v=0EGK4LZfaC4",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T09:23:17.505Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T09:23:17.505Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d4fecc0bbf11d304ff4fe"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "4 Steps to Solve Any Dynamic Programming (DP) Problem",
+  "channelName": "Greg Hogg",
+  "youtubeLink": "https://www.youtube.com/shorts/uUjFL0C-vY0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T09:25:00.497Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T09:25:00.497Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d500ac0bbf11d304ff4ff"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "Postgres Connection Pooling Masterclass | Hindi | Coder's Gyan",
+  "channelName": "Coder's Gyan",
+  "youtubeLink": "https://www.youtube.com/watch?v=MOq5yM6cMxw",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T09:25:30.812Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T09:25:30.812Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d5028c0bbf11d304ff500"
+  },
+  "domain": "Deployment",
+  "priority": 307,
+  "topic": "DevOps",
+  "videoName": "What is Open Telemetry and real world Devops dashboards",
+  "channelName": "Hitesh Choudhary",
+  "youtubeLink": "https://www.youtube.com/watch?v=r1hQ0WhE7rk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T09:26:00.472Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T09:26:00.472Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d846fc0bbf11d304ff501"
+  },
+  "domain": "System Design",
+  "priority": 501,
+  "topic": "System Design",
+  "videoName": "Computer Networking & System Design For DevOps in OneShot",
+  "channelName": "TrainWithShubham",
+  "youtubeLink": "https://www.youtube.com/watch?v=xN3BKHji12I",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T13:09:03.722Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T13:09:03.722Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d8480c0bbf11d304ff502"
+  },
+  "domain": "WebDev",
+  "priority": 212,
+  "topic": "SQL",
+  "videoName": "SQL subquery master class",
+  "channelName": "Chai aur Code",
+  "youtubeLink": "https://www.youtube.com/watch?v=6-Dsfgui0sE",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T13:09:20.167Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T13:09:20.167Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d8490c0bbf11d304ff503"
+  },
+  "domain": "AI/LLM",
+  "priority": 417,
+  "topic": "Claude",
+  "videoName": "Chat Session Management | Claude Agent SDK Series",
+  "channelName": "Piyush Garg",
+  "youtubeLink": "https://www.youtube.com/watch?v=0Pgwrqf0pRc",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-01T13:09:36.585Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T13:09:36.585Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1e71933ea516c9bd94d617"
+  },
+  "domain": "General",
+  "priority": 102,
+  "topic": "English",
+  "videoName": "Rule No. 1 of 121 Most Important Rules of Grammar for all Competitive Exams || Ft. Roshan Sir #ssc",
+  "channelName": "Mission Sarkari ",
+  "youtubeLink": "https://www.youtube.com/shorts/sKEorZxnjO0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-02T06:00:51.365Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T06:00:51.365Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1ec77e70d0cb0efc1041bb"
+  },
+  "domain": "AI/LLM",
+  "priority": 417,
+  "topic": "Claude",
+  "videoName": "Streaming Outputs | Claude Agent SDK Series",
+  "channelName": "Piyush Garg",
+  "youtubeLink": "https://www.youtube.com/watch?v=YXe4bRM99aI",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-02T12:07:26.277Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:51:20.038Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1ec7a570d0cb0efc1041bc"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "How To Build A Production Ready API - Auth, JWT, API Keys",
+  "channelName": "Web Dev Simplified",
+  "youtubeLink": "https://www.youtube.com/watch?v=U_D14T5TYuk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-02T12:08:05.133Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T12:08:05.133Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1ec7bf70d0cb0efc1041bd"
+  },
+  "domain": "Hobbies",
+  "priority": 801,
+  "topic": "Chess",
+  "videoName": "Beginning Chess Concepts by Professor Hikaru",
+  "channelName": "GMHikaru",
+  "youtubeLink": "https://www.youtube.com/watch?v=H764YiYKV_g",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-02T12:08:31.768Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T12:08:31.768Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1ec7df70d0cb0efc1041be"
+  },
+  "domain": "AI/LLM",
+  "priority": 408,
+  "topic": "Agentic AI",
+  "videoName": "0 Jobs to ₹4L/Month: The AI Business That Changed My Life",
+  "channelName": "Compile Future",
+  "youtubeLink": "https://www.youtube.com/watch?v=tDeLeyPvZn0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-02T12:09:03.682Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T12:09:03.682Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1ec80370d0cb0efc1041c0"
+  },
+  "domain": "WebDev",
+  "priority": 230,
+  "topic": "Database",
+  "videoName": "🚀 18 Database Optimization Techniques Every Backend Developer Must Know | Complete Masterclass",
+  "channelName": "Learn Code With Durgesh",
+  "youtubeLink": "https://www.youtube.com/watch?v=Aceg0n04LJw",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-02T12:09:39.318Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T12:14:21.904Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1ec81c70d0cb0efc1041c2"
+  },
+  "domain": "WebDev",
+  "priority": 231,
+  "topic": "Web Sockets",
+  "videoName": "WebSockets Explained: 5 Things Most Developers Never Learn",
+  "channelName": "ByteMonk",
+  "youtubeLink": "https://www.youtube.com/watch?v=BKonNa7XPdg",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-02T12:10:04.376Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T12:14:29.705Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1ec83d70d0cb0efc1041c4"
+  },
+  "domain": "Hobbies",
+  "priority": 802,
+  "topic": "YouTube",
+  "videoName": "Don’t Start YouTube in 2026 Until You Watch This",
+  "channelName": "SuperSuper Vlogs",
+  "youtubeLink": "https://www.youtube.com/watch?v=zrgeaCJZAjg",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-02T12:10:37.057Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T12:13:59.605Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1ec87870d0cb0efc1041c5"
+  },
+  "domain": "Other Programming",
+  "priority": 601,
+  "topic": "IoT",
+  "videoName": "How Your Code Really Controls Hardware",
+  "channelName": "Artful Bytes",
+  "youtubeLink": "https://www.youtube.com/watch?v=sp3mMwo3PO0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-02T12:11:36.003Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T12:11:36.003Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a20ff9481dd318b3da24625"
+  },
+  "domain": "System Design",
+  "priority": 501,
+  "topic": "System Design",
+  "videoName": "900+ hours of Learning System Design in 9 Minutes",
+  "channelName": "Maddy Zhang",
+  "youtubeLink": "https://www.youtube.com/watch?v=3Pusamd6BO4",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-04T04:31:16.395Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T04:31:16.395Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a20ffac81dd318b3da24626"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "Most Developers Design Permissions Wrong!",
+  "channelName": "𝗦𝘁𝗮𝗿𝗖𝗼𝗱𝗲 𝗞𝗵",
+  "youtubeLink": "https://www.youtube.com/watch?v=8SzfE9sngj8",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-04T04:31:40.885Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T04:31:40.885Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a20ffc181dd318b3da24627"
+  },
+  "domain": "WebDev",
+  "priority": 220,
+  "topic": "NextJS",
+  "videoName": "Build OpenClaw Clone | Hermes Agent | Self-Improving Agent - Next.JS 16, React, Node.js,TypeScript",
+  "channelName": "Wizard Engineer",
+  "youtubeLink": "https://www.youtube.com/watch?v=ifzjUR9uQsI",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-04T04:32:01.167Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T04:32:01.167Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a20ffe181dd318b3da24628"
+  },
+  "domain": "Other",
+  "priority": 904,
+  "topic": "IT",
+  "videoName": "Google Maps is unreasonably fast. Let me explain",
+  "channelName": "Veritasium",
+  "youtubeLink": "https://www.youtube.com/watch?v=kS-CGkiPetQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-04T04:32:33.448Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T04:32:33.448Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a20fff081dd318b3da24629"
+  },
+  "domain": "AI/LLM",
+  "priority": 411,
+  "topic": "AI Coding",
+  "videoName": "This Tool Forces AI To Write Good Code",
+  "channelName": "Web Dev Simplified",
+  "youtubeLink": "https://www.youtube.com/watch?v=t3my5ByUhFU",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-04T04:32:48.965Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T04:32:48.965Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a21000f81dd318b3da2462a"
+  },
+  "domain": "AI/LLM",
+  "priority": 417,
+  "topic": "Claude",
+  "videoName": "Claude AI Just Got A Massive Update Nobody Saw Coming",
+  "channelName": "Vaibhav Sisinty",
+  "youtubeLink": "https://www.youtube.com/watch?v=lpVkxuVmaLk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-04T04:33:19.754Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T04:33:19.754Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a21565581dd318b3da2462b"
+  },
+  "domain": "Deployment",
+  "priority": 302,
+  "topic": "Docker",
+  "videoName": "Learn Docker – Full DevOps Course for Deploying Containerized Apps",
+  "channelName": "freeCodeCamp.org",
+  "youtubeLink": "https://www.youtube.com/watch?v=rjjES5IsPdg",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-04T10:41:25.217Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T10:41:25.217Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a21566081dd318b3da2462c"
+  },
+  "domain": "System Design",
+  "priority": 501,
+  "topic": "System Design",
+  "videoName": "Reverse Proxy vs Load Balancer vs API Gateway: The Real Difference ?",
+  "channelName": "CsMadeEz",
+  "youtubeLink": "https://www.youtube.com/watch?v=-R5ak7-LiVY",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-04T10:41:36.757Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T10:41:36.757Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a21568b81dd318b3da2462d"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Javascript in 1 shot in Hindi | part 1",
+  "channelName": "Chai aur Code",
+  "youtubeLink": "https://www.youtube.com/watch?v=sscX432bMZo",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-04T10:42:19.499Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T10:42:19.499Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a21569d81dd318b3da2462e"
+  },
+  "domain": "Hobbies",
+  "priority": 802,
+  "topic": "YouTube",
+  "videoName": "Jeevan Ke Dukhon Se Yun Darte Nahin Hain~Kishore Kumar #shortsfeed#shorts#motivation#song#fypシ゚viral",
+  "channelName": "Aesthetic_Lyrixx",
+  "youtubeLink": "https://www.youtube.com/shorts/e8ceLl1jeFk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-04T10:42:37.103Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T10:42:37.103Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2156bb81dd318b3da2462f"
+  },
+  "domain": "WebDev",
+  "priority": 222,
+  "topic": "Redis",
+  "videoName": "Redis Architecture Explained | RESP, Event Loop and Data Storage | System Design By Microsoft SDE",
+  "channelName": "Mayank Joshi",
+  "youtubeLink": "https://www.youtube.com/watch?v=XJVl6BsV0_0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-04T10:43:07.605Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-04T10:43:07.605Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a22725391baeb7fb5fe4374"
+  },
+  "domain": "General",
+  "priority": 101,
+  "topic": "Communication Skill",
+  "videoName": "Always Talk in English || Every Day English Talking tips || Graded Reader || Improve Your English",
+  "channelName": "24-7 English",
+  "youtubeLink": "https://www.youtube.com/watch?v=XtULXfqMdrE",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-05T06:53:07.591Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-05T06:53:07.591Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23c94f64bef46046773477"
+  },
+  "domain": "General",
+  "priority": 101,
+  "topic": "Communication Skill",
+  "videoName": "We used AI GLASSES to cheat against GothamChess",
+  "channelName": "BotezLive",
+  "youtubeLink": "https://www.youtube.com/watch?v=DzSNskpoqIk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:16:31.254Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:16:31.254Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23c95b64bef46046773478"
+  },
+  "domain": "WebDev",
+  "priority": 203,
+  "topic": "CSS",
+  "videoName": "CSS Can Now Animate Between Pages",
+  "channelName": "Coding2GO",
+  "youtubeLink": "https://www.youtube.com/watch?v=XH1G58QqPIM",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:16:43.073Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:16:43.073Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23c96d64bef46046773479"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "From One Connection to One Million WebSockets Explained with code",
+  "channelName": "Chai aur Code",
+  "youtubeLink": "https://www.youtube.com/watch?v=GmK_yV9_ccY",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:17:01.975Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:50:39.676Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23c98564bef4604677347a"
+  },
+  "domain": "System Design",
+  "priority": 501,
+  "topic": "System Design",
+  "videoName": "Design a File Upload Service Like a Senior Engineer",
+  "channelName": "Milan Jovanović",
+  "youtubeLink": "https://www.youtube.com/watch?v=ka_WCmNdybE",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:17:25.997Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:17:25.997Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23c9ca64bef4604677347b"
+  },
+  "domain": "General",
+  "priority": 102,
+  "topic": "English",
+  "videoName": "Everyday English Conversation questions and answers for beginners “70000” sentences ",
+  "channelName": "29 English",
+  "youtubeLink": "https://www.youtube.com/watch?v=Gk6zU4iPQgc",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:18:34.898Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:18:34.898Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23ca0b64bef4604677347c"
+  },
+  "domain": "General",
+  "priority": 102,
+  "topic": "English",
+  "videoName": "How to Train Your Brain to Think in English | Speak English Fluently in 30 Days past2",
+  "channelName": "Miss Coco English",
+  "youtubeLink": "https://www.youtube.com/watch?v=sHieyY4r0-k",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:19:39.862Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:19:39.862Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23ca2064bef4604677347d"
+  },
+  "domain": "Other Programming",
+  "priority": 606,
+  "topic": "DotNet",
+  "videoName": "Why AI Won't Replace .NET Developers (But Another Developer Will)",
+  "channelName": "Mukesh Murugan",
+  "youtubeLink": "https://www.youtube.com/watch?v=dT8j7LiUMmU",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:20:00.420Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:20:00.420Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23ca2c64bef4604677347e"
+  },
+  "domain": "System Design",
+  "priority": 501,
+  "topic": "System Design",
+  "videoName": "System Design 101: APIs, Databases, Caching, CDNs, Load Balancing & Production Infra",
+  "channelName": "Hayk Simonyan",
+  "youtubeLink": "https://www.youtube.com/watch?v=oYxTTirKY8M",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:20:12.272Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:20:12.272Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23ca4b64bef4604677347f"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "Your backend solution for next Hackathon | Strapi",
+  "channelName": "Chai aur Code",
+  "youtubeLink": "https://www.youtube.com/watch?v=02ctXgIHMb0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:20:43.046Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:20:43.046Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23d05864bef46046773480"
+  },
+  "domain": "AI/LLM",
+  "priority": 406,
+  "topic": "AI Agent",
+  "videoName": "AI Agents for Product Managers - Fully Explained! (Hermes Agent walkthrough)",
+  "channelName": "The Swag Wala PM",
+  "youtubeLink": "https://www.youtube.com/watch?v=_TYcRUUTe9U",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:46:32.245Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:46:32.245Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23d06964bef46046773481"
+  },
+  "domain": "Deployment",
+  "priority": 302,
+  "topic": "Docker",
+  "videoName": "Docker Vs Kubernetes | What is Docker ? | What is Kubernetes ?",
+  "channelName": "Sheryians Coding School",
+  "youtubeLink": "https://www.youtube.com/watch?v=oyjGMFzKgVQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:46:49.539Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:46:49.539Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23d07d64bef46046773482"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Time Complexity & Big O notation | Analysis and Calculation | Java C++ Anuj Bhaiya ✅DSAOne Course #1",
+  "channelName": "Anuj Kumar Sharma",
+  "youtubeLink": "https://www.youtube.com/watch?v=N89PN_uyelU&list=PLUcsbZa0qzu3yNzzAxgvSgRobdUUJvz7p",
+  "series": true,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:47:09.980Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:50:04.979Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23d09e64bef46046773483"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Bit Manipulation Algorithms Part 1 | Interview Questions Java C++ | Anuj Bhaiya ✅| DSAOne Course #2",
+  "channelName": "Anuj Kumar Sharma",
+  "youtubeLink": "https://www.youtube.com/watch?v=Db8OmMfzwl8",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:47:42.012Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:47:42.012Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23d0a764bef46046773484"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Bit Masking - Important Bit Manipulation Algorithms Part 2 | Java C++ | Anuj Bhaiya✅DSAOne Course #3",
+  "channelName": "Anuj Kumar Sharma",
+  "youtubeLink": "https://www.youtube.com/watch?v=h7meukyY_bQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:47:51.510Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:47:51.510Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23d0c964bef46046773485"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "XOR Problems in Bit Manipulation | Advanced Bit Manipulation Techniques✅ Java C++ | DSAOne Course #4",
+  "channelName": "Anuj Kumar Sharma",
+  "youtubeLink": "https://www.youtube.com/watch?v=bTauscvOymA",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:48:25.052Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:48:25.052Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23d0da64bef46046773486"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Insertion Sort Algorithm | C++ / Java Complete explanation for Beginners and Code | DSAOne Course 18",
+  "channelName": "Anuj Kumar Sharma",
+  "youtubeLink": "https://www.youtube.com/watch?v=wWhAhp6PIuQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:48:42.863Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:48:42.863Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23d0e664bef46046773487"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Find Subarray with the given sum k 🔥| Hashmap in Java | DSA-One Course #28",
+  "channelName": "Anuj Kumar Sharma",
+  "youtubeLink": "https://www.youtube.com/watch?v=XzwUBIkR9pA",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:48:54.288Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:48:54.288Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a23d0f164bef46046773488"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Dynamic Programming 🔥| Coin Change Problem Leetcode | C++ | Java | DSA-One Course #86",
+  "channelName": "Anuj Kumar Sharma",
+  "youtubeLink": "https://www.youtube.com/watch?v=-NTaXJ7BBXs",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-06T07:49:05.798Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-06T07:49:05.798Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a26647988c13bf2a7020b51"
+  },
+  "domain": "AI/LLM",
+  "priority": 411,
+  "topic": "AI Coding",
+  "videoName": "How Senior Engineers Actually Build with AI in 2026 | Build a Full Stack Job Applications Platform",
+  "channelName": "JavaScript Mastery",
+  "youtubeLink": "https://www.youtube.com/watch?v=9dKA2hq4vf0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-08T06:43:05.344Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-08T06:43:05.344Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2664a488c13bf2a7020b53"
+  },
+  "domain": "Deployment",
+  "priority": 318,
+  "topic": "Hosting",
+  "videoName": "Final boss of self hosting",
+  "channelName": "Chai aur Code",
+  "youtubeLink": "https://www.youtube.com/watch?v=1YzNl1tkAik",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-08T06:43:48.142Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-08T06:44:06.452Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a83f2301dcac6b4a0299c"
+  },
+  "domain": "Deployment",
+  "priority": 308,
+  "topic": "AWS",
+  "videoName": "Do THIS Instead of Watching Endless Tutorials - How I'd Learn AWS FAST (2026)",
+  "channelName": "Jash Radia",
+  "youtubeLink": "https://www.youtube.com/watch?v=Qz3Mjk_7D0Y",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:46:26.033Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:46:26.033Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a8402301dcac6b4a0299d"
+  },
+  "domain": "WebDev",
+  "priority": 209,
+  "topic": "ReactJS",
+  "videoName": "How Authentication Works in React",
+  "channelName": "Shruti Kapoor",
+  "youtubeLink": "https://www.youtube.com/watch?v=2hvX-kpGse4",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:46:42.594Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:46:42.594Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a840f301dcac6b4a0299e"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "11 New JS Features Your AI Doesn’t Even Know About",
+  "channelName": "Web Dev Simplified",
+  "youtubeLink": "https://www.youtube.com/watch?v=7rxOOFvwU60",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:46:55.550Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:46:55.550Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a8424301dcac6b4a0299f"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "All Types of APIs Explained in 12 Minutes | REST, GraphQL, WebSockets & More",
+  "channelName": "Harshita Verma",
+  "youtubeLink": "https://www.youtube.com/watch?v=P9RgGEWJE7I",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:47:16.581Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:47:16.581Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a8435301dcac6b4a029a0"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "Why Passwords Are Never Sent on Email #codingshorts",
+  "channelName": "Nikhil Tiwari",
+  "youtubeLink": "https://www.youtube.com/shorts/VN-knu_b6TM",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:47:33.453Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:47:33.453Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a8445301dcac6b4a029a1"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "Why Elasticsearch Is So Fast",
+  "channelName": "PawelCodeStuff",
+  "youtubeLink": "https://www.youtube.com/watch?v=aGv1kd8XFog",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:47:49.434Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:47:49.434Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a8456301dcac6b4a029a2"
+  },
+  "domain": "WebDev",
+  "priority": 209,
+  "topic": "ReactJS",
+  "videoName": "Why Large JSON Freezes Your UI (And How to Fix It)",
+  "channelName": "Frontend Master",
+  "youtubeLink": "https://www.youtube.com/watch?v=e-O41ALfWNw",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:48:06.406Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:48:06.406Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a8460301dcac6b4a029a3"
+  },
+  "domain": "AI/LLM",
+  "priority": 411,
+  "topic": "AI Coding",
+  "videoName": "I Let Claude Opus 4.8 and InsForge Build an Entire Startup. Here's What Happened.",
+  "channelName": "Hitesh Choudhary",
+  "youtubeLink": "https://www.youtube.com/watch?v=-VkjpDF8crc",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:48:16.729Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:48:16.729Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a847e301dcac6b4a029a4"
+  },
+  "domain": "AI/LLM",
+  "priority": 405,
+  "topic": "RAG",
+  "videoName": "Learn Text Embeddings in 20 Minutes (full guide for beginners)",
+  "channelName": "Thu Vu",
+  "youtubeLink": "https://www.youtube.com/watch?v=Q6TBHDgWCDQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:48:46.833Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:48:46.833Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a848b301dcac6b4a029a5"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "Advanced Backend + AI Full Course 🚀 | Docker, Redis, System Design, AWS, RAG, LangChain",
+  "channelName": "VIRTUAL CODE",
+  "youtubeLink": "https://www.youtube.com/watch?v=_itqpLVS660",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:48:59.591Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:48:59.591Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a84c4301dcac6b4a029a6"
+  },
+  "domain": "Hobbies",
+  "priority": 801,
+  "topic": "Chess",
+  "videoName": "His Chess Literally BROKE Computers",
+  "channelName": "GothamChess",
+  "youtubeLink": "https://www.youtube.com/watch?v=Mn6GHMA8GIs",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:49:56.940Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:49:56.940Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a84ce301dcac6b4a029a7"
+  },
+  "domain": "Hobbies",
+  "priority": 801,
+  "topic": "Chess",
+  "videoName": "The Man Who Invented Brilliant Moves",
+  "channelName": "GothamChess",
+  "youtubeLink": "https://www.youtube.com/watch?v=Pv5jbBd2Ezk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:50:06.829Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:50:06.829Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a84df301dcac6b4a029a8"
+  },
+  "domain": "Hobbies",
+  "priority": 801,
+  "topic": "Chess",
+  "videoName": "Mikhail Tal Sacrifices EVERYTHING",
+  "channelName": "GothamChess",
+  "youtubeLink": "https://www.youtube.com/watch?v=X2BvaP_RDpo",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:50:23.393Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:50:23.393Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a8503301dcac6b4a029a9"
+  },
+  "domain": "Hobbies",
+  "priority": 801,
+  "topic": "Chess",
+  "videoName": "30 Brilliant Moves IN A ROW",
+  "channelName": "GothamChess",
+  "youtubeLink": "https://www.youtube.com/watch?v=qwhY4oVEfSM",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:50:59.685Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:50:59.685Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a8516301dcac6b4a029aa"
+  },
+  "domain": "Hobbies",
+  "priority": 801,
+  "topic": "Chess",
+  "videoName": "The Man Who Invented Chess",
+  "channelName": "GothamChess",
+  "youtubeLink": "https://www.youtube.com/watch?v=t-G0s8HgtcA",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:51:18.705Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:51:18.705Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2a8526301dcac6b4a029ab"
+  },
+  "domain": "Hobbies",
+  "priority": 801,
+  "topic": "Chess",
+  "videoName": "He Won The Championship With 1% Chance.",
+  "channelName": "GothamChess",
+  "youtubeLink": "https://www.youtube.com/watch?v=2MTWaM1_ISI",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T09:51:34.701Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T09:51:34.701Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2af593301dcac6b4a029ac"
+  },
+  "domain": "WebDev",
+  "priority": 206,
+  "topic": "Git",
+  "videoName": "Git & GitHub Full Course for Beginners | Industry Workflow (Part 1)",
+  "channelName": "Sheryians AI School",
+  "youtubeLink": "https://www.youtube.com/watch?v=WhDnNPkYAYk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T17:51:15.157Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T17:51:15.157Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2af5a4301dcac6b4a029ad"
+  },
+  "domain": "AI/LLM",
+  "priority": 411,
+  "topic": "AI Coding",
+  "videoName": "VIBE Coding is DEAD 💀",
+  "channelName": "Neeraj Walia",
+  "youtubeLink": "https://www.youtube.com/watch?v=G0YnO9rown0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-11T17:51:32.666Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-11T17:51:32.666Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2b4e228d551e64c8cf3dfe"
+  },
+  "domain": "Hobbies",
+  "priority": 801,
+  "topic": "Chess",
+  "videoName": "37 BRILLIANT MOVES IN A ROW",
+  "channelName": "GothamChess",
+  "youtubeLink": "https://www.youtube.com/watch?v=IEKZI9IUHC4",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-12T00:09:06.835Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-12T00:09:06.835Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d325d375fb99267b86e25"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Introduction to Linked List | Data Structures & Algorithms | Java Placement Course",
+  "channelName": "Apna College",
+  "youtubeLink": "https://www.youtube.com/watch?v=oAja8-Ulz6o",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:35:09.618Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:35:09.618Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d3585375fb99267b86e26"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "HashSet in Java | Hashing | Java Placement Course | Data Structures & Algorithms",
+  "channelName": "Apna College",
+  "youtubeLink": "https://www.youtube.com/watch?v=eJiGN1h8XzM",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:48:37.861Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:48:37.861Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d3593375fb99267b86e27"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "How to Reverse a Linked List? | Iterative + Recursive | Java Placement Course",
+  "channelName": "Apna College",
+  "youtubeLink": "https://www.youtube.com/watch?v=t7YaoQOFXzk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:48:51.824Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:48:51.824Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d35ac375fb99267b86e28"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Detect & Remove Cycle in Linked List | DSA Series by @shradhaKD",
+  "channelName": "Shradha Khapra",
+  "youtubeLink": "https://www.youtube.com/watch?v=-1E8ZMS0gSs",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:49:16.024Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:49:16.024Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d3675375fb99267b86e29"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "L81. Sliding Window Maximum | Queue",
+  "channelName": "Shradha Khapra",
+  "youtubeLink": "https://www.youtube.com/watch?v=XwG5cozqfaM",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:52:37.182Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:52:37.182Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d3688375fb99267b86e2a"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Largest Rectangle in Histogram | Best Solution & Code",
+  "channelName": "Shradha Khapra",
+  "youtubeLink": "https://www.youtube.com/watch?v=ysy1o-QEj3k",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:52:56.020Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:52:56.020Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d36a6375fb99267b86e2b"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "L74. Trapping Rainwater Problem | Optimal Solution & Code",
+  "channelName": "Shradha Khapra",
+  "youtubeLink": "https://www.youtube.com/watch?v=UHHp8USwx4M",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:53:26.710Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:53:26.710Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d36c4375fb99267b86e2c"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "L73. Next Greater Element - II | Stack & Queue",
+  "channelName": "Shradha Khapra",
+  "youtubeLink": "https://www.youtube.com/watch?v=If--3pm9K3U",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:53:56.574Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:53:56.574Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d36d2375fb99267b86e2d"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Design a Min Stack | Optimal Solution & Code",
+  "channelName": "Shradha Khapra",
+  "youtubeLink": "https://www.youtube.com/watch?v=wHDm-N2m2XY",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:54:10.193Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:54:10.193Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d3703375fb99267b86e2e"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "L79. Implement Queue using Stack & Stack using Queue",
+  "channelName": "Shradha Khapra",
+  "youtubeLink": "https://www.youtube.com/watch?v=sFvP5Ois0CE",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:54:59.939Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:54:59.939Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d370f375fb99267b86e2f"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Introduction to Linked List | Data Structures & Algorithms",
+  "channelName": "Shradha Khapra",
+  "youtubeLink": "https://www.youtube.com/watch?v=LyuuqCVkP5I",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:55:11.737Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:55:11.737Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d374c375fb99267b86e30"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "HashMap in Java | Hashing | Java Placement Course | Data Structures & Algorithms",
+  "channelName": "Apna College",
+  "youtubeLink": "https://www.youtube.com/watch?v=WeF3_nk-UqY",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:56:12.025Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:56:12.025Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d375a375fb99267b86e31"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "HashMap Implementation in Java | HashMap | Java with DSA",
+  "channelName": "Apna College",
+  "youtubeLink": "https://www.youtube.com/watch?v=KDZ_IXvpMG4",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T10:56:26.761Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T10:56:26.761Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d38df375fb99267b86e32"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "100+ JavaScript Concepts you Need to Know",
+  "channelName": "Fireship",
+  "youtubeLink": "https://www.youtube.com/watch?v=lkIFF4maKMU",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T11:02:55.125Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T11:02:55.125Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d3913375fb99267b86e33"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "JavaScript Is Weird (EXTREME EDITION)",
+  "channelName": "Low Byte Productions",
+  "youtubeLink": "https://www.youtube.com/watch?v=sRWE5tnaxlI",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T11:03:47.735Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T11:03:47.735Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d39ae375fb99267b86e34"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "JavaScript DOM Crash Course - Part 1",
+  "channelName": "Traversy Media",
+  "youtubeLink": "https://www.youtube.com/watch?v=0ik6X4DJKCc",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T11:06:22.580Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T11:06:45.821Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2d6345375fb99267b86e35"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Graph Data Structure | Tutorial for Graphs in Data Structures",
+  "channelName": "Apna College",
+  "youtubeLink": "https://www.youtube.com/watch?v=59fUtYYz7ZU",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-13T14:03:49.593Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-13T14:03:49.593Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a31030073e5d56a84b29d07"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "JavaScript Comparator Function | Sorting Explained!",
+  "channelName": "The Code Creative",
+  "youtubeLink": "https://www.youtube.com/watch?v=kxUNQtheCxM",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-16T08:02:08.954Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-16T08:02:08.954Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a31034573e5d56a84b29d08"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "The FASTEST sorting algorithm: Part 1 - TimSort",
+  "channelName": "Gaurav Sen",
+  "youtubeLink": "https://www.youtube.com/watch?v=emeME__917E",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-16T08:03:17.704Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-16T08:03:17.704Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a31034f73e5d56a84b29d09"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "The FASTEST sorting algorithm: Part 2 - Binary Insertion Sort",
+  "channelName": "Gaurav Sen",
+  "youtubeLink": "https://www.youtube.com/watch?v=6DOhQyqAAvU",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-16T08:03:27.156Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-16T08:03:27.156Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3106b773e5d56a84b29d0a"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Learn JavaScript Array Reduce In 10 Minutes",
+  "channelName": "Web Dev Simplified",
+  "youtubeLink": "https://www.youtube.com/watch?v=s1XVfm5mIuU",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-16T08:17:59.512Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-16T08:17:59.512Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a35149c7f91b59fc096af29"
+  },
+  "domain": "Other Programming",
+  "priority": 609,
+  "topic": "Python",
+  "videoName": "#2 Complete Python Programming Series 🐍 | Beginner to Advanced | Lecture 2",
+  "channelName": "SCALive",
+  "youtubeLink": "https://www.youtube.com/watch?v=XzvopluD6x4",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:06:20.743Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:06:20.743Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3514ec7f91b59fc096af2a"
+  },
+  "domain": "AI/LLM",
+  "priority": 411,
+  "topic": "AI Coding",
+  "videoName": "I Was Starting To Forget...",
+  "channelName": "Traversy Media",
+  "youtubeLink": "https://www.youtube.com/watch?v=S5xNFmAR2xk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:07:40.113Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:07:40.113Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3515367f91b59fc096af2b"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Don't Write Another Function Until You Watch This!",
+  "channelName": "Dev With Gull",
+  "youtubeLink": "https://www.youtube.com/watch?v=U1XycjpM0G0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:08:54.969Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:08:54.969Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3515487f91b59fc096af2c"
+  },
+  "domain": "General",
+  "priority": 102,
+  "topic": "English",
+  "videoName": "Think in English: Daily Speaking Practice for Beginners (Day 17)",
+  "channelName": "English speaking:way extra",
+  "youtubeLink": "https://www.youtube.com/watch?v=Br1EsgCl88U",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:09:12.582Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:09:12.582Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a35156b7f91b59fc096af2e"
+  },
+  "domain": "Hobbies",
+  "priority": 803,
+  "topic": "Car Driving",
+  "videoName": "Naye Drivers isi vajah se to मात खा जाते हैं and Gaadi nahi seekh paate 🙂",
+  "channelName": "Mechanical Jugadu",
+  "youtubeLink": "https://www.youtube.com/watch?v=-z3A983O5BU",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:09:47.257Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:10:30.470Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3515a87f91b59fc096af2f"
+  },
+  "domain": "General",
+  "priority": 102,
+  "topic": "English",
+  "videoName": "How to Train Your Brain to Think in English | Speak English Fluently in 30 Days past3",
+  "channelName": "Miss Coco English",
+  "youtubeLink": "https://www.youtube.com/watch?v=tSOLlkVBZD4",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:10:48.780Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:10:48.780Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3515c57f91b59fc096af30"
+  },
+  "domain": "Other Programming",
+  "priority": 609,
+  "topic": "Python",
+  "videoName": "#1 Complete Python Programming Series 🐍 | Introduction to Python | Complete Course",
+  "channelName": "SCALive",
+  "youtubeLink": "https://www.youtube.com/watch?v=HlYnGfEWuWU",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:11:17.058Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:11:17.058Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a35167c7f91b59fc096af31"
+  },
+  "domain": "AI/LLM",
+  "priority": 406,
+  "topic": "AI Agent",
+  "videoName": "Generative AI vs Agentic AI vs AI Agents",
+  "channelName": "Apna College",
+  "youtubeLink": "https://www.youtube.com/watch?v=jNJH6uD5LQE",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:14:20.035Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:14:20.035Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3516ac7f91b59fc096af32"
+  },
+  "domain": "WebDev",
+  "priority": 212,
+  "topic": "SQL",
+  "videoName": "Common Table Expression CTE in SQL master class",
+  "channelName": "Chai aur Code",
+  "youtubeLink": "https://www.youtube.com/watch?v=3OGrCtdnSFA",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:15:08.975Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:15:08.975Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3516b97f91b59fc096af33"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Hashing in Java | One Shot | 5 Best Questions",
+  "channelName": "Apna College",
+  "youtubeLink": "https://www.youtube.com/watch?v=rTRcntABSZ4",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:15:21.440Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:15:21.440Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3517047f91b59fc096af34"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Introduction to Graphs | Data Structure & Algorithms",
+  "channelName": "Shradha Khapra",
+  "youtubeLink": "https://www.youtube.com/watch?v=RpgyCJBbl5E&list=PLGjplNEQ1it-0w_PkFtKzH0ZExo6Lvm6R",
+  "series": true,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:16:36.043Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:16:36.043Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3517147f91b59fc096af35"
+  },
+  "domain": "General",
+  "priority": 102,
+  "topic": "English",
+  "videoName": "Ending Consonant Blends",
+  "channelName": "Usha Madam",
+  "youtubeLink": "https://www.youtube.com/shorts/87JxkporBwk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:16:52.055Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:16:52.055Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3517307f91b59fc096af36"
+  },
+  "domain": "AI/LLM",
+  "priority": 411,
+  "topic": "AI Coding",
+  "videoName": "Can AI Build Real Time Chess Game?",
+  "channelName": "Piyush Garg",
+  "youtubeLink": "https://www.youtube.com/watch?v=u-oVTGSq4eE",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:17:20.275Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:17:20.275Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3517657f91b59fc096af37"
+  },
+  "domain": "AI/LLM",
+  "priority": 408,
+  "topic": "Agentic AI",
+  "videoName": "18. Monitor Your Agentic Chatbot with LangSmith & LangGraph | Part 6 | Agentic AI",
+  "channelName": "DSwithBappy",
+  "youtubeLink": "https://www.youtube.com/watch?v=-ua10fOAdFQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:18:13.485Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:18:13.485Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a35179a7f91b59fc096af38"
+  },
+  "domain": "General",
+  "priority": 102,
+  "topic": "English",
+  "videoName": "How To Speak English Like A Pro In 90 Days | Complete Roadmap",
+  "channelName": "Janhavi Panwar",
+  "youtubeLink": "https://www.youtube.com/watch?v=Lwbr0tFNSmE",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:19:06.552Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:19:06.552Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3517b07f91b59fc096af39"
+  },
+  "domain": "Other Programming",
+  "priority": 609,
+  "topic": "Python",
+  "videoName": "FastAPI crash course in Hindi",
+  "channelName": "Chai aur Code",
+  "youtubeLink": "https://www.youtube.com/watch?v=foGklduxhM0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:19:28.246Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:19:28.246Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3517bf7f91b59fc096af3a"
+  },
+  "domain": "Other Programming",
+  "priority": 609,
+  "topic": "Python",
+  "videoName": "FastAPI Full Course 2026 in Hindi | Beginner to Advanced | Projects + Interview Preparation",
+  "channelName": "Mohit Decodes",
+  "youtubeLink": "https://www.youtube.com/watch?v=fxRCoEUmq8s",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:19:43.333Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:19:43.333Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3517da7f91b59fc096af3b"
+  },
+  "domain": "WebDev",
+  "priority": 220,
+  "topic": "NextJS",
+  "videoName": "Build a Full Stack AI Personal Agent App with Next.js, React, Antigravity 2.0 CLI & Sent.dm",
+  "channelName": "TubeGuruji",
+  "youtubeLink": "https://www.youtube.com/watch?v=2yd4grkXyUU",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:20:10.564Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:20:10.564Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3517e87f91b59fc096af3c"
+  },
+  "domain": "General",
+  "priority": 105,
+  "topic": "Maths",
+  "videoName": "Safalta Batch Class 1 | Time & Work | Basic to Advance Questions | Ultra Calc Tricks Abhinay Sharma",
+  "channelName": "Abhinay Maths",
+  "youtubeLink": "https://www.youtube.com/watch?v=Srk9TIbhGh4",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-19T10:20:24.241Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:20:24.241Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3672ff82cf75f2f277713e"
+  },
+  "domain": "WebDev",
+  "priority": 206,
+  "topic": "Git",
+  "videoName": "Complete Git and GitHub Tutorial for Beginners",
+  "channelName": "Apna College",
+  "youtubeLink": "https://www.youtube.com/watch?v=Ez8F0nW6S-w",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-20T11:01:19.976Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-20T11:01:19.976Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a37e25382cf75f2f277713f"
+  },
+  "domain": "WebDev",
+  "priority": 207,
+  "topic": "NodeJS",
+  "videoName": "You Can Finally Stop Using Bun",
+  "channelName": "Mehul Mohan",
+  "youtubeLink": "https://www.youtube.com/watch?v=y--xkGbsmZc",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-21T13:08:35.584Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-21T13:08:35.584Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a37e26282cf75f2f2777140"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "Regular Expressions (Regex) - Visually Explained",
+  "channelName": "Visually Explained",
+  "youtubeLink": "https://www.youtube.com/watch?v=V_DzcyGTXW0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-21T13:08:50.381Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-21T13:08:50.381Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3ac819c83ec9585518ff4e"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "JavaScript Cookies vs Local Storage vs Session Storage",
+  "channelName": "Web Dev Simplified",
+  "youtubeLink": "https://www.youtube.com/watch?v=GihQAC1I39Q",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-23T17:53:29.121Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-23T17:53:29.121Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3ac82ac83ec9585518ff4f"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Debugging JavaScript Cool trics and tips",
+  "channelName": "techsith",
+  "youtubeLink": "https://www.youtube.com/watch?v=-bS6u_oQFtc",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-23T17:53:46.246Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-23T17:53:46.246Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3cec87023806176737a8e9"
+  },
+  "domain": "AI/LLM",
+  "priority": 417,
+  "topic": "Claude",
+  "videoName": "🚀 Get Claude AI for FREE !!",
+  "channelName": "Darnesh AI",
+  "youtubeLink": "https://www.youtube.com/watch?v=zcreJuNB-GQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-25T08:53:27.699Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-25T08:53:27.699Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3ceca4023806176737a8eb"
+  },
+  "domain": "AI/LLM",
+  "priority": 0,
+  "topic": "LangChain",
+  "videoName": "Langchain Crash Course for JS/TS Developers | Learn LangChain in One Video",
+  "channelName": "Sangam Mukherjee",
+  "youtubeLink": "https://www.youtube.com/watch?v=pqaGxKW_OjQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-25T08:53:56.008Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-25T08:53:56.008Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3cecb4023806176737a8ec"
+  },
+  "domain": "WebDev",
+  "priority": 209,
+  "topic": "ReactJS",
+  "videoName": "Does React Always Re-render After setState? | React Interview Question #shorts",
+  "channelName": "codebypc",
+  "youtubeLink": "https://www.youtube.com/shorts/-OwvcDrYA6w",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-25T08:54:12.433Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-25T08:54:12.433Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3cecc0023806176737a8ed"
+  },
+  "domain": "AI/LLM",
+  "priority": 406,
+  "topic": "AI Agent",
+  "videoName": "Agent first testing for production applicaiton",
+  "channelName": "Chai aur Code",
+  "youtubeLink": "https://www.youtube.com/watch?v=hYIb2xs0vvk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-25T08:54:24.022Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-25T08:54:24.022Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3ced10023806176737a8ee"
+  },
+  "domain": "WebDev",
+  "priority": 212,
+  "topic": "SQL",
+  "videoName": "SQL Transactions Explained 🔥 How Banks Protect Data | COMMIT, ROLLBACK, ACID (MySQL + PostgreSQL)",
+  "channelName": "Ajay yadav",
+  "youtubeLink": "https://www.youtube.com/watch?v=gusOx1zUMKw",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-25T08:55:44.969Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-25T08:55:44.969Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3ced1c023806176737a8ef"
+  },
+  "domain": "AI/LLM",
+  "priority": 417,
+  "topic": "Claude",
+  "videoName": "Claude AI Full Course | Basic To Advance",
+  "channelName": "Tube Sensei",
+  "youtubeLink": "https://www.youtube.com/watch?v=9vsg5kSYeEg",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-25T08:55:56.311Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-25T08:55:56.311Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3ced28023806176737a8f0"
+  },
+  "domain": "WebDev",
+  "priority": 218,
+  "topic": "TypeScript",
+  "videoName": "Complete Typescript in under 5 hours",
+  "channelName": "Hitesh Choudhary",
+  "youtubeLink": "https://www.youtube.com/watch?v=ZchBYjHFCC4&list=PLRAV69dS1uWQKITluruJ8ciyCi9bybQ9E",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-25T08:56:08.239Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-25T08:56:08.239Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3ced32023806176737a8f1"
+  },
+  "domain": "General",
+  "priority": 102,
+  "topic": "English",
+  "videoName": "Learn “However, Nevertheless, Nonetheless” | English Grammar | Learn English Fast",
+  "channelName": "Say It",
+  "youtubeLink": "https://www.youtube.com/watch?v=MHnDXLmO4YQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-25T08:56:18.626Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-25T08:56:18.626Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e5a5496829b950052daca"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "How JavaScript Works 🔥& Execution Context | Namaste JavaScript Ep.1",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=ZvbzSrg0afE",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T10:54:12.742Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T10:54:12.742Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e5a6396829b950052dacb"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "How JavaScript Code is executed? ❤️& Call Stack | Namaste JavaScript Ep. 2",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=iLWTnMzWtj4",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T10:54:27.205Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T10:54:27.205Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e7082c00b074559f38aa0"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "SHORTEST JS Program 🔥window & this keyword | Namaste JavaScript Ep. 5",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=QCRpVw2KXf8",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T12:28:51.026Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T12:28:51.026Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e71c2c00b074559f38aa1"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "The Scope Chain, 🔥Scope & Lexical Environment | Namaste JavaScript Ep. 7",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=uH-tVP8MUs8",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T12:34:10.431Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T12:34:10.431Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e7643c00b074559f38aa2"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "let & const in JS 🔥Temporal Dead Zone | | Namaste JavaScript Ep. 8",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=BNC6slYCj50",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T12:53:23.730Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T12:53:23.730Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e7650c00b074559f38aa3"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "undefined vs not defined in JS 🤔 | Namaste JavaScript Ep. 6",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=B7iF6G3EyIk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T12:53:36.239Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T12:53:36.239Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e81a9c00b074559f38aa4"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Stack and Heap memory in javascript",
+  "channelName": "Chai aur Code",
+  "youtubeLink": "https://www.youtube.com/watch?v=7gwc-1czolw",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T13:42:01.883Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T13:42:01.883Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e81b4c00b074559f38aa5"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Closures in JS 🔥 | Namaste JavaScript Episode 10",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=qikxEIxsXco",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T13:42:12.802Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T13:42:12.802Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e81bfc00b074559f38aa6"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "FIRST CLASS FUNCTIONS 🔥ft. Anonymous Functions | Namaste JavaScript Ep. 13",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=SHINoHxvTso",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T13:42:23.980Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T13:42:23.980Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e81c8c00b074559f38aa7"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Asynchronous JavaScript & EVENT LOOP from scratch 🔥 | Namaste JavaScript Ep.15",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=8zKuNo4ay8E",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T13:42:32.569Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T13:42:32.569Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e81d3c00b074559f38aa8"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Prototype and Prototypal Inheritance in Javascript | Frontend Interview Question",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=wstwjQ1yqWQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T13:42:43.779Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T13:42:43.779Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3e81e4c00b074559f38aa9"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "It took me 12 years to realise that I'll tell you in 35 minutes (as a Software Engineer)",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=dkMWK37zxW0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T13:43:00.580Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T13:43:00.580Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3ea70f46bc95ae6a4eb627"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "BLOCK SCOPE & Shadowing in JS 🔥| Namaste JavaScript 🙏 Ep. 9",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=lW_erSjyMeM",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-26T16:21:35.833Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-26T16:21:35.833Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a401e8093c78fd587f9d51d"
+  },
+  "domain": "WebDev",
+  "priority": 212,
+  "topic": "SQL",
+  "videoName": "SQL vs NoSQL: Which Database Type Do You Actually Need? #youtube #technology #ytshorts",
+  "channelName": "Tech & Code Vibe",
+  "youtubeLink": "https://www.youtube.com/watch?v=myE48ssWDTM",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-27T19:03:28.142Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-27T19:03:28.142Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a401e8b93c78fd587f9d51e"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "CORS Masterclass: From Beginner to Production Fixes | One Shot | Web Devs",
+  "channelName": "Cosmy",
+  "youtubeLink": "https://www.youtube.com/watch?v=464UgfB8K18",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-27T19:03:39.242Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-27T19:03:39.242Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a401ec193c78fd587f9d51f"
+  },
+  "domain": "System Design",
+  "priority": 501,
+  "topic": "System Design",
+  "videoName": "What is VoIP (Voice Over Internet Protocol)",
+  "channelName": "Piyush Garg",
+  "youtubeLink": "https://www.youtube.com/watch?v=rTO4rM3hXLY",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-27T19:04:33.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-27T19:04:33.521Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a401ede93c78fd587f9d520"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Modern JavaScript Full Beginner Course",
+  "channelName": "Conner Ardman",
+  "youtubeLink": "https://www.youtube.com/watch?v=oQlrw-xViA8",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-27T19:05:02.622Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-27T19:05:02.622Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a401f1093c78fd587f9d521"
+  },
+  "domain": "AI/LLM",
+  "priority": 401,
+  "topic": "Talks",
+  "videoName": "What is Harness Engineering?",
+  "channelName": "Piyush Garg",
+  "youtubeLink": "https://www.youtube.com/watch?v=IqQFaj3oO0Q",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-27T19:05:52.090Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-27T19:05:52.090Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a401f1f93c78fd587f9d522"
+  },
+  "domain": "WebDev",
+  "priority": 221,
+  "topic": "DSA",
+  "videoName": "You Will Never Forget DSA Again (If You Do This)",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=vpFqWwYMrBs",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-27T19:06:07.371Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-27T19:06:07.371Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a401f2a93c78fd587f9d523"
+  },
+  "domain": "WebDev",
+  "priority": 206,
+  "topic": "Git",
+  "videoName": "GitHub Actions tutorial in Hindi - Automate deployment to github pages & Sonar Cloud Integration",
+  "channelName": "CODERS NEVER QUIT",
+  "youtubeLink": "https://www.youtube.com/watch?v=ookIfjc8dW0",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-27T19:06:18.521Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-27T19:06:18.521Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a402b3093c78fd587f9d524"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "javaScript call apply and bind",
+  "channelName": "techsith",
+  "youtubeLink": "https://www.youtube.com/watch?v=c0mLRpw-9rI",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-27T19:57:36.485Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-27T19:57:36.485Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a402b3b93c78fd587f9d525"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Creating a Promise, Chaining & Error Handling | Ep 03 Season 02 Namaste JavaScript",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=U74BJcr8NeQ",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-27T19:57:47.735Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-27T19:57:47.735Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a402b4693c78fd587f9d526"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Callback Hell | Ep  01 Season 02 - Namaste JavaScript",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=yEKtJGha3yM",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-27T19:57:58.220Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-27T19:57:58.220Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a402b6793c78fd587f9d527"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "JavaScript Practical Applications of Call, Apply and Bind functions",
+  "channelName": "techsith",
+  "youtubeLink": "https://www.youtube.com/watch?v=AYVYxezrMWA",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-27T19:58:31.601Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-27T19:58:31.601Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a40e2f0fc5e71752d5167c9"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Callback Functions in JS ft. Event Listeners 🔥| Namaste JavaScript Ep. 14",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=btj35dh3_U8",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-28T09:01:36.792Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-28T09:01:36.792Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4131fe2dc91917fa9978f1"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "What is the JavaScript event loop really all about - Java Brains",
+  "channelName": "Java Brains",
+  "youtubeLink": "https://www.youtube.com/watch?v=EI7sN1dDwcY",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-28T14:38:54.839Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-28T14:38:54.839Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4133e42dc91917fa9978f2"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Throttling in Javascript | Walmart Frontend Interview Question",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=81NGEXAaa3Y",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-28T14:47:00.515Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-28T14:47:00.515Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4133ef2dc91917fa9978f3"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "What is API gateway really all about? Java Brains - Brain Bytes",
+  "channelName": "Java Brains",
+  "youtubeLink": "https://www.youtube.com/watch?v=1vjOv_f9L8I",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-28T14:47:11.695Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-28T14:47:11.695Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4133f92dc91917fa9978f4"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Local Storage & Session Storage [ with Code Examples ]",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=MOd5cTJ6kaA",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-28T14:47:21.142Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-28T14:47:21.142Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4134072dc91917fa9978f5"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "CRAZY JS INTERVIEW 🤯ft. Closures | Namaste 🙏 JavaScript Ep. 12",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=t1nFAMws5FI",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-28T14:47:35.713Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-28T14:47:35.713Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4134112dc91917fa9978f6"
+  },
+  "domain": "WebDev",
+  "priority": 214,
+  "topic": "Backend",
+  "videoName": "CORS, Preflight Request, OPTIONS Method | Access Control Allow Origin Error Explained",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=tcLW5d0KAYE",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-28T14:47:45.805Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-28T14:47:45.805Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a41345b2dc91917fa9978f7"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Polyfill for bind method | Javascript Interview Questions",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=ke_y6z0xRpk",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-28T14:48:59.294Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-28T14:48:59.294Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4134662dc91917fa9978f8"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "Debouncing in Javascript | Flipkart UI Interview Question",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=Zo-6_qx8uxg",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-28T14:49:10.656Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-28T14:49:10.656Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a4134702dc91917fa9978f9"
+  },
+  "domain": "WebDev",
+  "priority": 204,
+  "topic": "JavaScript",
+  "videoName": "JS Engine EXPOSED 🔥 Google's V8 Architecture 🚀 | Namaste JavaScript Ep. 16",
+  "channelName": "Akshay Saini",
+  "youtubeLink": "https://www.youtube.com/watch?v=2WJL19wDH68",
+  "series": false,
+  "downloaded": false,
+  "createdAt": {
+    "$date": "2026-06-28T14:49:20.687Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-28T14:49:20.687Z"
   },
   "__v": 0
 }]

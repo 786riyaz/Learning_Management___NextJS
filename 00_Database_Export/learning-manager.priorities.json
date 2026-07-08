@@ -1620,13 +1620,125 @@
   },
   "domain": "Other Programming",
   "topic": "Go Lang",
-  "moduleOrder": 0,
-  "learnPriority": 0,
+  "moduleOrder": 612,
+  "learnPriority": 612,
   "createdAt": {
     "$date": "2026-05-26T06:19:59.491Z"
   },
   "updatedAt": {
-    "$date": "2026-05-26T06:19:59.491Z"
+    "$date": "2026-06-01T07:13:43.291Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1d3111c0bbf11d304ff4f5"
+  },
+  "domain": "AI/LLM",
+  "topic": "Claude",
+  "moduleOrder": 417,
+  "learnPriority": 417,
+  "createdAt": {
+    "$date": "2026-06-01T07:13:21.478Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-01T07:13:58.801Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1ec80370d0cb0efc1041bf"
+  },
+  "domain": "WebDev",
+  "topic": "Database",
+  "moduleOrder": 230,
+  "learnPriority": 230,
+  "createdAt": {
+    "$date": "2026-06-02T12:09:39.091Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T12:14:21.848Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1ec81c70d0cb0efc1041c1"
+  },
+  "domain": "WebDev",
+  "topic": "Web Sockets",
+  "moduleOrder": 231,
+  "learnPriority": 231,
+  "createdAt": {
+    "$date": "2026-06-02T12:10:04.125Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T12:14:29.668Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a1ec83c70d0cb0efc1041c3"
+  },
+  "domain": "Hobbies",
+  "topic": "YouTube",
+  "moduleOrder": 802,
+  "learnPriority": 802,
+  "createdAt": {
+    "$date": "2026-06-02T12:10:36.835Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-02T12:13:59.537Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a2664a388c13bf2a7020b52"
+  },
+  "domain": "Deployment",
+  "topic": "Hosting",
+  "moduleOrder": 318,
+  "learnPriority": 318,
+  "createdAt": {
+    "$date": "2026-06-08T06:43:47.749Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-08T06:44:06.425Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a35156a7f91b59fc096af2d"
+  },
+  "domain": "Hobbies",
+  "topic": "Car Driving",
+  "moduleOrder": 803,
+  "learnPriority": 803,
+  "createdAt": {
+    "$date": "2026-06-19T10:09:46.810Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-19T10:10:30.430Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a3ceca3023806176737a8ea"
+  },
+  "domain": "AI/LLM",
+  "topic": "LangChain",
+  "moduleOrder": 0,
+  "learnPriority": 0,
+  "createdAt": {
+    "$date": "2026-06-25T08:53:55.553Z"
+  },
+  "updatedAt": {
+    "$date": "2026-06-25T08:53:55.553Z"
   },
   "__v": 0
 }]
