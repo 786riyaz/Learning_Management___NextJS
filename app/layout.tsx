@@ -1,9 +1,19 @@
 import "./globals.css";
 import type { ReactNode } from "react";
 import Sidebar from "@/components/Sidebar";
+import PwaProvider from "@/components/PwaProvider";
 export const metadata = {
 title: "Learning Manager",
 description: "Learning Videos Manager",
+applicationName: "Learning Manager",
+icons: {
+icon: [{ url: "/icons/icon-192.png", sizes: "192x192", type: "image/png" }],
+apple: "/icons/apple-touch-icon.png",
+},
+appleWebApp: { capable: true, title: "Learning Manager", statusBarStyle: "black-translucent" as const },
+};
+export const viewport = {
+themeColor: "#030712",
 };
 export default function RootLayout({ children }: { children: ReactNode }) {
 return (
@@ -15,6 +25,7 @@ return (
 {children}
 </main>
 </div>
+<PwaProvider />
 </body>
 </html>
 );

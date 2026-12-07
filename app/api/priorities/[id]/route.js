@@ -2,7 +2,6 @@ import { NextResponse } from "next/server";
 import connectDB from "@/lib/mongodb";
 import Priority from "@/models/Priority";
 import Video from "@/models/Video";
-
 // ======================
 // DELETE PRIORITY
 // ======================
@@ -16,7 +15,6 @@ return NextResponse.json({ success: true, message: "Priority deleted successfull
 return NextResponse.json({ success: false, message: error.message }, { status: 500 });
 }
 }
-
 // ======================
 // UPDATE PRIORITY
 // ======================

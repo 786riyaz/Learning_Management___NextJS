@@ -1,7 +1,6 @@
 import { NextResponse } from "next/server";
 import connectDB from "@/lib/mongodb";
 import Task from "@/models/Task";
-
 export async function GET() {
   try {
     await connectDB();
@@ -11,7 +10,6 @@ export async function GET() {
     return NextResponse.json({ success: false, message: error.message }, { status: 500 });
   }
 }
-
 export async function POST(request) {
   try {
     await connectDB();

@@ -1,10 +1,8 @@
 import { NextResponse } from "next/server";
-
 export async function GET(request) {
   const { searchParams } = new URL(request.url);
   const url = searchParams.get("url");
   if (!url) return NextResponse.json({ error: "Missing url" }, { status: 400 });
-
   try {
     // Normalize YouTube Shorts URL to a standard watch URL for oEmbed compatibility
     // oEmbed doesn't support /shorts/ URLs directly
@@ -13,7 +11,6 @@ export async function GET(request) {
     if (shortsMatch) {
       normalizedUrl = `https://www.youtube.com/watch?v=${shortsMatch[1]}`;
     }
-
     const res = await fetch(
       `https://www.youtube.com/oembed?url=${encodeURIComponent(normalizedUrl)}&format=json`,
       { next: { revalidate: 3600 } }

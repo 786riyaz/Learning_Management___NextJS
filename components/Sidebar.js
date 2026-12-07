@@ -2,9 +2,16 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
+import { usePwaInstall } from "@/lib/pwaInstall";
 export default function Sidebar() {
 const pathname = usePathname();
 const [open, setOpen] = useState(false);
+const [showHelp, setShowHelp] = useState(false);
+const { canPrompt, isInstalled, install } = usePwaInstall();
+const handleInstall = async () => {
+const ok = await install();
+if (!ok) setShowHelp(true);
+};
 useEffect(() => { setOpen(false); }, [pathname]);
 useEffect(() => {
 if (open) {
@@ -33,6 +40,14 @@ className={`p-3 rounded-lg transition-all text-sm font-medium ${pathname === ite
 {item.name}
 </Link>
 ))}
+{!isInstalled && (
+<button
+onClick={handleInstall}
+className="p-3 rounded-lg transition-all text-sm font-medium text-left hover:bg-gray-800"
+>
+⬇️ Install App
+</button>
+)}
 </nav>
 );
 return (
@@ -81,6 +96,21 @@ aria-label="Close menu"
 </button>
 </div>
 <NavLinks />
+</div>
+</div>
+)}
+{showHelp && (
+<div className="fixed inset-0 z-[70] bg-black/70 flex items-center justify-center p-4" onClick={() => setShowHelp(false)}>
+<div className="bg-gray-900 border border-gray-700 rounded-xl p-6 max-w-md w-full text-sm text-gray-200" onClick={(e) => e.stopPropagation()}>
+<h2 className="text-lg font-bold text-white mb-3">Install Learning Manager</h2>
+<p className="mb-3">Your browser has not offered the one-click install yet. Install it from the Chrome menu:</p>
+<ol className="list-decimal pl-5 space-y-1 mb-3">
+<li>Click the <b>⋮</b> menu (top-right in Chrome)</li>
+<li>Choose <b>Cast, save and share → Install page as app</b> (or <b>Install Learning Manager</b>)</li>
+<li>On mobile: <b>⋮ → Add to Home screen / Install app</b></li>
+</ol>
+<p className="text-gray-400 mb-4">If that option is missing, make sure you are running <code>npm run build</code> + <code>npm start</code>, and on a phone use an HTTPS address.</p>
+<button onClick={() => setShowHelp(false)} className="bg-blue-600 hover:bg-blue-500 text-white px-4 py-2 rounded-lg">Close</button>
 </div>
 </div>
 )}

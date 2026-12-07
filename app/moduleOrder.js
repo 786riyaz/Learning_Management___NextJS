@@ -10,7 +10,6 @@ const DOMAIN_ORDER = [
   "Hobbies",
   "Other",
 ];
-
 module.exports = {
   DOMAIN_ORDER,
 };

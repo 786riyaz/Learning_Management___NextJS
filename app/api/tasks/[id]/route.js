@@ -1,7 +1,6 @@
 import { NextResponse } from "next/server";
 import connectDB from "@/lib/mongodb";
 import Task from "@/models/Task";
-
 export async function PUT(request, { params }) {
   try {
     await connectDB();
@@ -13,7 +12,6 @@ export async function PUT(request, { params }) {
     return NextResponse.json({ success: false, message: error.message }, { status: 500 });
   }
 }
-
 export async function DELETE(request, { params }) {
   try {
     await connectDB();

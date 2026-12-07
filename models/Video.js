@@ -1,5 +1,4 @@
 import mongoose from "mongoose";
-
 const VideoSchema = new mongoose.Schema(
   {
     domain:      { type: String,  default: "" },
@@ -30,5 +29,4 @@ const VideoSchema = new mongoose.Schema(
   },
   { timestamps: true }
 );
-
 export default mongoose.models.Video || mongoose.model("Video", VideoSchema);
