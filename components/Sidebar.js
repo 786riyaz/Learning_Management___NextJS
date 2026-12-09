@@ -231,19 +231,19 @@ export default function Sidebar() {
         className="md:hidden fixed top-0 left-0 right-0 z-40 bg-black/90 backdrop-blur border-b border-gray-800"
         style={{ paddingTop: "env(safe-area-inset-top, 0px)" }}
       >
-        <div className="h-14 flex items-center justify-between px-4">
-          <div className="flex items-center gap-2.5 min-w-0">
-            <img src="/logo.png" alt="Learning Manager logo" width="30" height="30" className="w-[30px] h-[30px] rounded-full flex-shrink-0" />
-            <span className="text-base font-semibold truncate">{current ? current.name : "Learning Manager"}</span>
-          </div>
+        <div className="h-14 flex items-center gap-1 px-2">
           <button
             onClick={() => setOpen(true)}
-            className="text-gray-200 w-11 h-11 -mr-2 flex items-center justify-center rounded-xl hover:bg-gray-800 transition-colors"
+            className="text-gray-200 w-11 h-11 flex-shrink-0 flex items-center justify-center rounded-xl hover:bg-gray-800 transition-colors"
             aria-label="Open menu"
             aria-expanded={open}
           >
             <Icon name="menu" size={24} />
           </button>
+          <div className="flex items-center gap-2.5 min-w-0">
+            <img src="/logo.png" alt="Learning Manager logo" width="30" height="30" className="w-[30px] h-[30px] rounded-full flex-shrink-0" />
+            <span className="text-base font-semibold truncate">{current ? current.name : "Learning Manager"}</span>
+          </div>
         </div>
       </header>
 
