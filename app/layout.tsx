@@ -19,6 +19,7 @@ appleWebApp: { capable: true, title: "Learning Manager", statusBarStyle: "black-
 };
 export const viewport = {
 themeColor: "#030712",
+viewportFit: "cover" as const,
 };
 export default function RootLayout({ children }: { children: ReactNode }) {
 return (
@@ -26,7 +27,7 @@ return (
 <body className="bg-gray-950 text-white">
 <div className="flex">
 <Sidebar />
-<main className="flex-1 min-h-screen md:p-8 p-4 pt-16 md:pt-8">
+<main id="main-content" className="app-main flex-1 min-w-0 min-h-screen">
 {children}
 </main>
 </div>

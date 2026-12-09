@@ -435,7 +435,7 @@ className="bg-gray-200 dark:bg-gray-700 disabled:opacity-30 text-gray-700 dark:t
 </>
 )}
 <button onClick={() => handleEdit(item)} className="bg-blue-600 hover:bg-blue-700 text-white text-xs px-2.5 py-1 rounded">Edit</button>
-<button onClick={() => handleDelete(item._id)} className="bg-red-500 hover:bg-red-600 text-white text-xs px-2.5 py-1 rounded">Del</button>
+<button onClick={() => handleDelete(item._id)} className="bg-red-500 hover:bg-red-600 text-white text-xs px-2.5 py-1 rounded">Delete</button>
 </div>
 </div>
 <p className="font-semibold text-gray-900 dark:text-white text-sm">{item.topic}</p>

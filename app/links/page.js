@@ -305,7 +305,7 @@ return (
 </div>
 <div className="flex gap-2 flex-shrink-0">
 <button onClick={() => handleEdit(item)} className="bg-blue-600 hover:bg-blue-700 text-white text-xs px-2.5 py-1 rounded transition-colors">Edit</button>
-<button onClick={() => handleDelete(item._id)} className="bg-red-500 hover:bg-red-600 text-white text-xs px-2.5 py-1 rounded transition-colors">Del</button>
+<button onClick={() => handleDelete(item._id)} className="bg-red-500 hover:bg-red-600 text-white text-xs px-2.5 py-1 rounded transition-colors">Delete</button>
 </div>
 </div>
 <p className="font-semibold text-gray-900 dark:text-white text-sm mb-1">{item.topic}</p>

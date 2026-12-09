@@ -391,7 +391,7 @@ return (
 </div>
 <div className="flex gap-1.5">
 <button onClick={() => handleEdit(task)} className="bg-blue-600 hover:bg-blue-700 text-white text-xs px-2.5 py-1 rounded transition-colors">Edit</button>
-<button onClick={() => handleDelete(task._id)} className="bg-red-500 hover:bg-red-600 text-white text-xs px-2.5 py-1 rounded transition-colors">Del</button>
+<button onClick={() => handleDelete(task._id)} className="bg-red-500 hover:bg-red-600 text-white text-xs px-2.5 py-1 rounded transition-colors">Delete</button>
 </div>
 </div>
 </div>
